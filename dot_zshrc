@@ -74,6 +74,9 @@ plugins=(git)
 
 source $ZSH/oh-my-zsh.sh
 
+# Prepend bold magenta hostname badge to distinguish local host from remote SSH shells
+PROMPT='%B%F{magenta}[%m]%f%b '"$PROMPT"
+
 # User configuration
 
 # export MANPATH="/usr/local/man:$MANPATH"
